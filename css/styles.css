@@ -422,10 +422,10 @@ html[data-scheme="dark"] .um-pill {
   object-fit: contain;
   object-position: center bottom;
   inset: auto;
-  top: 15%;
-  left: 9%;
-  width: 88%;
-  height: 88%;
+  top: 13%;
+  left: 7%;
+  width: 90%;
+  height: 90%;
 }
 
 .panel-card {
